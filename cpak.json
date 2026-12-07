@@ -4,7 +4,7 @@
   "name": "Node LTS SDK",
   "description": "Node.js tools for cpak development environments.",
   "version": "24.21.0",
-  "image": "ghcr.io/containerpak/sdk-node-lts@sha256:35e428c002c5f35b8596e25a21c7bc2cd25112dbb1ddca492345bd5e087d3150",
+  "image": "ghcr.io/containerpak/sdk-node-lts@sha256:edf016b79cd0f49851ed750f280e7d36f4e9e958dd46873805e998aea452f2d9",
   "binaries": [
     "/usr/local/bin/node",
     "/usr/local/bin/npm",
